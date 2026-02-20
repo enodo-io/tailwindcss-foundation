@@ -1,0 +1,16 @@
+/* ===== Spacing overrides (base: 0.25rem = 4px) =====
+ * Values 1–6 match Tailwind defaults (N × 0.25rem)
+ * Values 7+ override the default scale
+ * =================================================== */
+@theme {
+  --spacing-7: 2rem; /* su7  = 32px  */
+  --spacing-8: 2.5rem; /* su8  = 40px  */
+  --spacing-9: 3rem; /* su9  = 48px  */
+  --spacing-10: 3.5rem; /* su10 = 56px  */
+  --spacing-11: 4rem; /* su11 = 64px  */
+  --spacing-12: 4.5rem; /* su12 = 72px  */
+  --spacing-13: 5rem; /* su13 = 80px  */
+  --spacing-14: 7.5rem; /* su14 = 120px */
+  --spacing-15: 10rem; /* su15 = 160px */
+  --spacing-16: 12.5rem; /* su16 = 200px */
+}

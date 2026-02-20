@@ -1,0 +1,24 @@
+{
+  "extends": ["stylelint-config-standard"],
+  "rules": {
+    "at-rule-no-unknown": [
+      true,
+      {
+        "ignoreAtRules": ["utility", "theme", "apply", "reference", "layer"]
+      }
+    ],
+    "property-no-unknown": [
+      true,
+      {
+        "ignoreProperties": ["z-index"]
+      }
+    ],
+    "import-notation": "string",
+    "at-rule-empty-line-before": [
+      "always",
+      {
+        "ignore": ["inside-block", "first-nested", "blockless-after-blockless", "after-comment"]
+      }
+    ]
+  }
+}

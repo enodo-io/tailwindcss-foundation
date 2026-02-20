@@ -1,0 +1,5 @@
+@theme {
+  --breakpoint-sm: 600px;
+  --breakpoint-md: 1008px;
+  --breakpoint-lg: 1280px;
+}

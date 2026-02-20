@@ -1,0 +1,36 @@
+{
+  "name": "@enodo/tailwindcss-foundation",
+  "version": "1.0.0",
+  "description": "Tailwind CSS v4 design tokens: breakpoints, spacing scale, z-index, typography",
+  "keywords": ["tailwind", "tailwindcss", "theme", "tokens", "breakpoints", "spacing", "z-index", "typography", "gel"],
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/enodo-io/tailwindcss-foundation"
+  },
+  "homepage": "https://github.com/enodo-io/tailwindcss-foundation#readme",
+  "bugs": {
+    "url": "https://github.com/enodo-io/tailwindcss-foundation/issues"
+  },
+  "exports": {
+    ".": "./src/index.css",
+    "./breakpoints": "./src/breakpoints.css",
+    "./spacing": "./src/spacing.css",
+    "./z-index": "./src/z-index.css",
+    "./typography": "./src/typography.css"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "lint": "stylelint 'src/*.css'",
+    "format": "prettier --write 'src/*.css'"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2",
+    "stylelint": "^16.0.0",
+    "stylelint-config-standard": "^37.0.0"
+  }
+}

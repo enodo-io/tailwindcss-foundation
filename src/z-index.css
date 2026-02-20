@@ -1,0 +1,18 @@
+@theme {
+  --z-hide: -1;
+  --z-base: 0;
+  --z-selected: 25;
+  --z-active: 50;
+  --z-dropdown: 1000;
+  --z-popover: 2000;
+  --z-tooltip: 3000;
+  --z-banner: 4000;
+  --z-nav: 5000;
+  --z-nav-fixed: 5050;
+  --z-modal-bg: 9000;
+  --z-modal: 9050;
+}
+
+@utility z-* {
+  z-index: --value(--z-*);
+}
